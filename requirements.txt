@@ -1,0 +1,7 @@
+pyspark==3.4.1
+pandas
+numpy
+boto3
+jupyter
+pillow
+findspark

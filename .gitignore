@@ -1,0 +1,16 @@
+# Ignorer les dossiers de clés et secrets
+Secrets/
+keys/
+*.json
+*.pem
+*.csv
+
+# Ignorer le dossier de données (très lourd)
+data/
+
+# Environnement virtuel
+venv/
+
+# Mac & Jupyter
+.DS_Store
+.ipynb_checkpoints/
