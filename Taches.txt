@@ -1,0 +1,7 @@
+Objectifs:
+- Mise en place du projet en local
+- PCA PySpark
+- Prise en main de EMR
+
+Tâches:
+- Commmencer à lire et modifer le notebook

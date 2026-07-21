@@ -11,7 +11,7 @@ La volonté de l’entreprise est de préserver la biodiversité des fruits en p
 ``` ```
 Votre start-up souhaite dans un premier temps se faire connaître en mettant à disposition du grand public **une application mobile** qui permettrait aux utilisateurs de prendre en **photo un fruit et d'obtenir des informations sur ce fruit**.
 
-Pour la start-up, cette application permettrait de sensibiliser le grand public à la biodiversité des fruits et de mettre en place une première version du moteur de **classification des images de fruits**.
+Pour la start-up, cette application permettrait de sensibiliser le grand public à la biodiversité des fruits et de mettre en place une première version du moteur de  **classification des images de fruits**.
 
 De plus, le développement de l’application mobile permettra de construire une **première version de l'architecture Big Data** nécessaire.
 
@@ -52,7 +52,7 @@ Ce coût, qui devrait rester inférieur à 10 euros pour une utilisation raisonn
 # Livrables
 
 - Un **notebook** sur le cloud contenant les **scripts en Pyspark** exécutables (le preprocessing et une étape de **réduction de dimension de type PCA**).
-- Les **images** du jeu de données initial ainsi que la **sortie de la réduction de dimension** (une matrice écrite sur **un fichier CSV ou autre**) disponible dans un **espace de stockage sur le cloud**.
+- Les **images** du jeu de données initial ainsi que la **sortie de la réduction de dimension** (une matrice écrite sur **un fichier CSV ou autre**) disponible dans un **espace de stockage sur le cloud** (juste une poignée pour pouvoir tester sur le cloud et eviter les coûts).
 - Un **support de présentation** pour la soutenance, présentant :
     - les différentes **briques d'architecture** choisies sur le cloud ;
     - leur **rôle** dans l’**architecture Big Data** ;
