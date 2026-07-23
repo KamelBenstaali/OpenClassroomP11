@@ -4,4 +4,6 @@ Objectifs:
 - Prise en main de EMR
 
 Tâches:
-- Commmencer à lire et modifer le notebook
+- ajouter l'architecture logiciel ( architecture global des services + Architecture du cluster)
+
+- Mettre à jour la documentation
