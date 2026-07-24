@@ -1,9 +1,10 @@
-Objectifs:
-- Mise en place du projet en local
-- PCA PySpark
-- Prise en main de EMR
-
 Tâches:
-- ajouter l'architecture logiciel ( architecture global des services + Architecture du cluster)
+- Compléter la création du EMR et la suite des actions sur AWS- ressayer de run le notebook local sur Mac
 
+- Séparer les codes du run local dans un notebook et les codes deploiement cloud sur un autre notebook et supprimer les cellules inutiles.
+- ajouter l'architecture logiciel ( architecture global des services + Architecture du cluster)
 - Mettre à jour la documentation
+- Documentation sur la mise à echelle
+- Justifier le respect RGPD avec les actions réalisées
+- Justifier la scalabilité
+- essayer d'afficher le DAG spark sur AWS (pour montrer la chaine des étapes de traitement bigData).

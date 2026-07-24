@@ -1,7 +1,7 @@
 # Projet Big Data Cloud - Startup AgriTech "Fruits!"
 
 ## 📖 Contexte du projet
-Vous êtes Data Scientist dans une jeune start-up de l'AgriTech nommée **Fruits!**. L'objectif de l'entreprise est de préserver la biodiversité en développant des robots cueilleurs intelligents capables d'appliquer des traitements spécifiques à chaque espèce de fruit.
+Une start-up de l'AgriTech nommée **Fruits!**. L'objectif de l'entreprise est de préserver la biodiversité en développant des robots cueilleurs intelligents capables d'appliquer des traitements spécifiques à chaque espèce de fruit.
 
 Le premier grand projet de l'entreprise est de mettre à disposition du grand public une application mobile de classification d'images de fruits. Ce projet consiste à poser les fondations de l'**architecture Big Data** nécessaire pour entraîner ce moteur de classification, en commençant par un environnement local (PySpark) avant un déploiement sur le cloud (**AWS EMR**).
 
